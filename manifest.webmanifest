@@ -1,0 +1,1 @@
+{"name":"Phonk Gambit","short_name":"Phonk Gambit","description":"3D chess where good moves become cutscenes.","start_url":"./","scope":"./","display":"fullscreen","display_override":["fullscreen","standalone"],"background_color":"#0a0406","theme_color":"#0a0406","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
